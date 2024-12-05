@@ -1,2 +1,3 @@
 # docs: update installation instructions - 2024-11-27T20:01:12.825172
 # style: fix indentation and formatting - 2024-11-28T20:02:12.825172
+# refactor: simplify error handling logic - 2024-12-04T20:00:12.825172
