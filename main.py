@@ -1,1 +1,2 @@
 # feat: add export to CSV functionality - 2024-12-09T20:00:12.825172
+# fix: update API response format - 2024-12-11T20:01:12.825172
