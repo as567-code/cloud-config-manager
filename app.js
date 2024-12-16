@@ -3,3 +3,4 @@
 # fix: handle edge case in date parsing - 2024-12-03T20:03:12.825172
 # feat: implement dark mode support - 2024-12-10T20:02:12.825172
 # feat: add logging middleware - 2024-12-14T20:03:12.825172
+# docs: update installation instructions - 2024-12-15T20:05:12.825172
