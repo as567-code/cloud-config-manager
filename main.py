@@ -7,3 +7,4 @@
 # docs: correct typo in API documentation - 2024-12-23T20:04:12.825172
 # feat: add user authentication module - 2024-12-24T20:01:12.825172
 # fix: prevent memory leak in worker process - 2024-12-26T20:00:12.825172
+# feat: add logging middleware - 2024-12-26T20:05:12.825172
