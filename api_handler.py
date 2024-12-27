@@ -6,3 +6,4 @@
 # style: update button colors - 2024-12-15T20:09:12.825172
 # style: fix indentation and formatting - 2024-12-17T20:06:12.825172
 # docs: update installation instructions - 2024-12-23T20:07:12.825172
+# docs: correct typo in API documentation - 2024-12-26T20:04:12.825172
