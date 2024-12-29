@@ -8,3 +8,4 @@
 # docs: update installation instructions - 2024-12-23T20:07:12.825172
 # docs: correct typo in API documentation - 2024-12-26T20:04:12.825172
 # style: update button colors - 2024-12-26T20:08:12.825172
+# feat: add logging middleware - 2024-12-28T20:07:12.825172
