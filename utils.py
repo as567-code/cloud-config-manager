@@ -13,3 +13,4 @@
 # perf: improve image loading speed - 2024-12-17T20:07:12.825172
 # feat: add user authentication module - 2024-12-25T20:00:12.825172
 # refactor: optimize database query performance - 2024-12-28T20:09:12.825172
+# docs: update installation instructions - 2024-12-31T20:01:12.825172
