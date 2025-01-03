@@ -17,3 +17,4 @@
 # refactor: extract helper function - 2024-12-31T20:02:12.825172
 # feat: add user authentication module - 2024-12-31T20:03:12.825172
 # fix: prevent memory leak in worker process - 2025-01-01T20:03:12.825172
+# test: add unit tests for api endpoints - 2025-01-02T20:00:12.825172
