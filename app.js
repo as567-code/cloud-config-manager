@@ -5,3 +5,4 @@
 # feat: add logging middleware - 2024-12-14T20:03:12.825172
 # docs: update installation instructions - 2024-12-15T20:05:12.825172
 # test: add unit tests for api endpoints - 2024-12-26T20:07:12.825172
+# fix: update API response format - 2025-01-02T20:01:12.825172
