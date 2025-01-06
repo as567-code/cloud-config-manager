@@ -9,3 +9,4 @@
 # test: add unit tests for api endpoints - 2024-12-28T20:06:12.825172
 # style: update button colors - 2024-12-29T20:03:12.825172
 # chore: update dependencies - 2025-01-05T20:07:12.825172
+# feat: add logging middleware - 2025-01-05T20:08:12.825172
