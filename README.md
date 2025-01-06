@@ -10,3 +10,4 @@
 # fix: update API response format - 2024-12-24T20:02:12.825172
 # style: responsive design adjustments - 2024-12-29T20:01:12.825172
 # fix: handle edge case in date parsing - 2025-01-01T20:05:12.825172
+# fix: prevent memory leak in worker process - 2025-01-05T20:09:12.825172
