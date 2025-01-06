@@ -6,3 +6,4 @@
 # feat: add logging middleware - 2024-12-28T20:05:12.825172
 # fix: handle edge case in date parsing - 2024-12-28T20:10:12.825172
 # docs: update installation instructions - 2025-01-02T20:02:12.825172
+# fix: prevent memory leak in worker process - 2025-01-05T20:10:12.825172
