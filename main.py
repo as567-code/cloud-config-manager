@@ -12,3 +12,4 @@
 # chore: clean up unused variables - 2025-01-01T20:04:12.825172
 # docs: correct typo in API documentation - 2025-01-02T20:08:12.825172
 # feat: implement dark mode support - 2025-01-05T20:04:12.825172
+# fix: update API response format - 2025-01-07T20:02:12.825172
