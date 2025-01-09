@@ -12,3 +12,4 @@
 # fix: handle edge case in date parsing - 2025-01-01T20:05:12.825172
 # fix: prevent memory leak in worker process - 2025-01-05T20:09:12.825172
 # fix: update API response format - 2025-01-07T20:01:12.825172
+# docs: correct typo in API documentation - 2025-01-08T20:01:12.825172
