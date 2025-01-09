@@ -9,3 +9,4 @@
 # fix: handle edge case in date parsing - 2024-12-28T20:11:12.825172
 # fix: resolve indexing error in main loop - 2024-12-29T20:02:12.825172
 # docs: update installation instructions - 2025-01-05T20:03:12.825172
+# feat: add export to CSV functionality - 2025-01-08T20:04:12.825172
