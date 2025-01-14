@@ -8,3 +8,4 @@
 # docs: update installation instructions - 2025-01-02T20:02:12.825172
 # fix: prevent memory leak in worker process - 2025-01-05T20:10:12.825172
 # style: fix indentation and formatting - 2025-01-07T20:04:12.825172
+# feat: add logging middleware - 2025-01-13T20:01:12.825172
