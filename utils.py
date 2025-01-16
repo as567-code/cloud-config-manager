@@ -22,3 +22,4 @@
 # test: add unit tests for api endpoints - 2025-01-10T20:01:12.825172
 # fix: resolve indexing error in main loop - 2025-01-12T20:03:12.825172
 # fix: resolve indexing error in main loop - 2025-01-12T20:05:12.825172
+# fix: update API response format - 2025-01-15T20:03:12.825172
