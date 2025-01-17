@@ -11,3 +11,4 @@
 # docs: update installation instructions - 2025-01-05T20:03:12.825172
 # feat: add export to CSV functionality - 2025-01-08T20:04:12.825172
 # test: add unit tests for api endpoints - 2025-01-16T20:03:12.825172
+# style: update button colors - 2025-01-16T20:08:12.825172
