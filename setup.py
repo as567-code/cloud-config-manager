@@ -10,3 +10,4 @@
 # fix: resolve indexing error in main loop - 2024-12-29T20:02:12.825172
 # docs: update installation instructions - 2025-01-05T20:03:12.825172
 # feat: add export to CSV functionality - 2025-01-08T20:04:12.825172
+# test: add unit tests for api endpoints - 2025-01-16T20:03:12.825172
