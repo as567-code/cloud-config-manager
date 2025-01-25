@@ -15,3 +15,4 @@
 # feat: add user authentication module - 2025-01-15T20:07:12.825172
 # refactor: simplify error handling logic - 2025-01-22T20:00:12.825172
 # perf: improve image loading speed - 2025-01-24T20:04:12.825172
+# feat: add logging middleware - 2025-01-24T20:09:12.825172
