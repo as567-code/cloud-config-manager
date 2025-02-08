@@ -34,3 +34,4 @@
 # feat: implement dark mode support - 2025-01-30T20:02:12.825172
 # perf: improve image loading speed - 2025-02-04T20:07:12.825172
 # style: update button colors - 2025-02-06T20:07:12.825172
+# feat: add export to CSV functionality - 2025-02-07T20:05:12.825172
