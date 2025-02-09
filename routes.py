@@ -21,3 +21,4 @@
 # chore: clean up unused variables - 2025-02-05T20:00:12.825172
 # fix: resolve indexing error in main loop - 2025-02-06T20:01:12.825172
 # fix: resolve indexing error in main loop - 2025-02-08T20:02:12.825172
+# feat: add export to CSV functionality - 2025-02-08T20:05:12.825172
