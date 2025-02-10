@@ -20,3 +20,4 @@
 # feat: add export to CSV functionality - 2025-02-03T20:08:12.825172
 # perf: improve image loading speed - 2025-02-04T20:03:12.825172
 # feat: add export to CSV functionality - 2025-02-09T20:01:12.825172
+# style: responsive design adjustments - 2025-02-09T20:02:12.825172
