@@ -19,3 +19,4 @@
 # style: fix indentation and formatting - 2025-01-22T20:08:12.825172
 # feat: add export to CSV functionality - 2025-02-03T20:08:12.825172
 # perf: improve image loading speed - 2025-02-04T20:03:12.825172
+# feat: add export to CSV functionality - 2025-02-09T20:01:12.825172
