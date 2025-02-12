@@ -36,3 +36,4 @@
 # style: update button colors - 2025-02-06T20:07:12.825172
 # feat: add export to CSV functionality - 2025-02-07T20:05:12.825172
 # perf: improve image loading speed - 2025-02-08T20:07:12.825172
+# fix: handle edge case in date parsing - 2025-02-11T20:02:12.825172
