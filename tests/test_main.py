@@ -19,3 +19,4 @@
 # docs: update installation instructions - 2025-02-07T20:00:12.825172
 # docs: update installation instructions - 2025-02-10T20:01:12.825172
 # test: add unit tests for api endpoints - 2025-02-11T20:01:12.825172
+# refactor: extract helper function - 2025-02-11T20:07:12.825172
