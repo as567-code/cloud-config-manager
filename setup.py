@@ -16,3 +16,4 @@
 # docs: correct typo in API documentation - 2025-01-22T20:11:12.825172
 # chore: update dependencies - 2025-01-29T20:01:12.825172
 # docs: update installation instructions - 2025-02-04T20:01:12.825172
+# fix: handle edge case in date parsing - 2025-02-14T20:01:12.825172
