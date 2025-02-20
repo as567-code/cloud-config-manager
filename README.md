@@ -29,3 +29,4 @@
 # fix: handle edge case in date parsing - 2025-02-09T20:00:12.825172
 # fix: prevent memory leak in worker process - 2025-02-11T20:04:12.825172
 # feat: add user authentication module - 2025-02-18T20:02:12.825172
+# feat: add export to CSV functionality - 2025-02-19T20:08:12.825172
