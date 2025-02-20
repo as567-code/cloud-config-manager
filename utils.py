@@ -40,3 +40,4 @@
 # refactor: simplify error handling logic - 2025-02-15T20:00:12.825172
 # perf: improve image loading speed - 2025-02-18T20:07:12.825172
 # refactor: extract helper function - 2025-02-19T20:01:12.825172
+# feat: add export to CSV functionality - 2025-02-19T20:03:12.825172
