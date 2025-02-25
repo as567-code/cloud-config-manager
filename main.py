@@ -26,3 +26,4 @@
 # feat: implement dark mode support - 2025-02-06T20:03:12.825172
 # style: fix indentation and formatting - 2025-02-08T20:01:12.825172
 # docs: correct typo in API documentation - 2025-02-18T20:01:12.825172
+# fix: prevent memory leak in worker process - 2025-02-24T20:01:12.825172
