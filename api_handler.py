@@ -24,3 +24,4 @@
 # test: add unit tests for api endpoints - 2025-02-10T20:00:12.825172
 # style: update button colors - 2025-02-20T20:02:12.825172
 # test: add unit tests for api endpoints - 2025-02-20T20:03:12.825172
+# fix: update API response format - 2025-02-25T20:05:12.825172
