@@ -28,3 +28,4 @@
 # style: update button colors - 2025-02-25T20:03:12.825172
 # fix: prevent memory leak in worker process - 2025-02-25T20:06:12.825172
 # refactor: extract helper function - 2025-02-26T20:03:12.825172
+# docs: update installation instructions - 2025-02-26T20:05:12.825172
