@@ -41,3 +41,4 @@
 # docs: update installation instructions - 2025-02-20T20:09:12.825172
 # style: update button colors - 2025-02-25T20:01:12.825172
 # refactor: extract helper function - 2025-02-27T20:00:12.825172
+# test: add unit tests for api endpoints - 2025-02-27T20:01:12.825172
