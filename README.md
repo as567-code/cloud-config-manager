@@ -31,3 +31,4 @@
 # feat: add user authentication module - 2025-02-18T20:02:12.825172
 # feat: add export to CSV functionality - 2025-02-19T20:08:12.825172
 # chore: update dependencies - 2025-02-25T20:04:12.825172
+# chore: clean up unused variables - 2025-03-03T20:00:12.825172
