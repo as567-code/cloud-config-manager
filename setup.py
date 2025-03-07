@@ -21,3 +21,4 @@
 # fix: resolve indexing error in main loop - 2025-02-20T20:04:12.825172
 # fix: resolve indexing error in main loop - 2025-02-20T20:11:12.825172
 # style: update button colors - 2025-02-24T20:00:12.825172
+# test: add unit tests for api endpoints - 2025-03-06T20:03:12.825172
