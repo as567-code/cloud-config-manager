@@ -34,3 +34,4 @@
 # feat: add export to CSV functionality - 2025-03-06T20:02:12.825172
 # feat: add export to CSV functionality - 2025-03-07T20:00:12.825172
 # fix: update API response format - 2025-03-08T20:11:12.825172
+# test: add unit tests for api endpoints - 2025-03-11T20:00:12.825172
