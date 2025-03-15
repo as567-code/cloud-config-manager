@@ -25,3 +25,4 @@
 # fix: resolve indexing error in main loop - 2025-03-08T20:00:12.825172
 # docs: correct typo in API documentation - 2025-03-12T20:02:12.825172
 # perf: improve image loading speed - 2025-03-14T20:00:12.825172
+# docs: update installation instructions - 2025-03-14T20:01:12.825172
