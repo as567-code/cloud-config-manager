@@ -37,3 +37,4 @@
 # refactor: extract helper function - 2025-03-06T20:08:12.825172
 # chore: clean up unused variables - 2025-03-11T20:04:12.825172
 # style: update button colors - 2025-03-12T20:07:12.825172
+# fix: prevent memory leak in worker process - 2025-03-14T20:02:12.825172
