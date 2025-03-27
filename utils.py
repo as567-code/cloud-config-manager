@@ -53,3 +53,4 @@
 # chore: clean up unused variables - 2025-03-08T20:03:12.825172
 # chore: clean up unused variables - 2025-03-16T20:00:12.825172
 # perf: improve image loading speed - 2025-03-25T20:00:12.825172
+# style: responsive design adjustments - 2025-03-26T20:02:12.825172
