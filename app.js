@@ -28,3 +28,4 @@
 # fix: prevent memory leak in worker process - 2025-03-01T20:03:12.825172
 # fix: update API response format - 2025-03-02T20:02:12.825172
 # feat: add export to CSV functionality - 2025-03-20T20:02:12.825172
+# feat: add export to CSV functionality - 2025-03-26T20:08:12.825172
