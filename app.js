@@ -29,3 +29,4 @@
 # fix: update API response format - 2025-03-02T20:02:12.825172
 # feat: add export to CSV functionality - 2025-03-20T20:02:12.825172
 # feat: add export to CSV functionality - 2025-03-26T20:08:12.825172
+# perf: improve image loading speed - 2025-03-27T20:00:12.825172
