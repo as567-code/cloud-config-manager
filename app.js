@@ -30,3 +30,4 @@
 # feat: add export to CSV functionality - 2025-03-20T20:02:12.825172
 # feat: add export to CSV functionality - 2025-03-26T20:08:12.825172
 # perf: improve image loading speed - 2025-03-27T20:00:12.825172
+# refactor: optimize database query performance - 2025-03-29T20:00:12.825172
