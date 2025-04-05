@@ -42,3 +42,4 @@
 # perf: improve image loading speed - 2025-03-22T20:02:12.825172
 # style: fix indentation and formatting - 2025-03-31T20:07:12.825172
 # chore: update dependencies - 2025-04-01T20:03:12.825172
+# style: responsive design adjustments - 2025-04-04T20:02:12.825172
