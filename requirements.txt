@@ -46,3 +46,4 @@
 # fix: handle edge case in date parsing - 2025-03-20T20:03:12.825172
 # feat: implement dark mode support - 2025-03-26T20:04:12.825172
 # fix: update API response format - 2025-03-31T20:01:12.825172
+# fix: update API response format - 2025-04-04T20:08:12.825172
