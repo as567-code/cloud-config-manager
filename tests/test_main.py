@@ -41,3 +41,4 @@
 # chore: clean up unused variables - 2025-03-31T20:00:12.825172
 # refactor: extract helper function - 2025-03-31T20:02:12.825172
 # perf: improve image loading speed - 2025-04-01T20:01:12.825172
+# fix: update API response format - 2025-04-05T20:00:12.825172
