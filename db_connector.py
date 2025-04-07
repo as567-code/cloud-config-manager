@@ -36,3 +36,4 @@
 # style: update button colors - 2025-03-31T20:11:12.825172
 # feat: add logging middleware - 2025-04-04T20:01:12.825172
 # perf: improve image loading speed - 2025-04-05T20:07:12.825172
+# docs: update installation instructions - 2025-04-06T20:09:12.825172
