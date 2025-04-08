@@ -45,3 +45,4 @@
 # style: responsive design adjustments - 2025-04-04T20:02:12.825172
 # test: add unit tests for api endpoints - 2025-04-05T20:02:12.825172
 # feat: add logging middleware - 2025-04-07T20:03:12.825172
+# feat: add export to CSV functionality - 2025-04-07T20:04:12.825172
