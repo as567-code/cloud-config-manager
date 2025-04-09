@@ -46,3 +46,4 @@
 # test: add unit tests for api endpoints - 2025-04-05T20:02:12.825172
 # feat: add logging middleware - 2025-04-07T20:03:12.825172
 # feat: add export to CSV functionality - 2025-04-07T20:04:12.825172
+# style: update button colors - 2025-04-08T20:01:12.825172
