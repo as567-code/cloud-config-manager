@@ -40,3 +40,4 @@
 # fix: update API response format - 2025-04-06T20:03:12.825172
 # feat: add logging middleware - 2025-04-07T20:00:12.825172
 # chore: update dependencies - 2025-04-08T20:02:12.825172
+# perf: improve image loading speed - 2025-04-09T20:07:12.825172
