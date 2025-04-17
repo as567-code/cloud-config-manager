@@ -50,3 +50,4 @@
 # feat: add export to CSV functionality - 2025-04-09T20:02:12.825172
 # style: update button colors - 2025-04-10T20:01:12.825172
 # perf: improve image loading speed - 2025-04-14T20:01:12.825172
+# refactor: extract helper function - 2025-04-16T20:08:12.825172
