@@ -64,3 +64,4 @@
 # chore: update dependencies - 2025-04-16T20:07:12.825172
 # chore: update dependencies - 2025-04-17T20:01:12.825172
 # docs: correct typo in API documentation - 2025-04-17T20:09:12.825172
+# feat: add export to CSV functionality - 2025-04-22T20:06:12.825172
