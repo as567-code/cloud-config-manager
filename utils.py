@@ -67,3 +67,4 @@
 # feat: add export to CSV functionality - 2025-04-22T20:06:12.825172
 # fix: prevent memory leak in worker process - 2025-04-25T20:07:12.825172
 # fix: resolve indexing error in main loop - 2025-04-25T20:09:12.825172
+# feat: add logging middleware - 2025-04-26T20:04:12.825172
