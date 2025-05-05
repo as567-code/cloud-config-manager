@@ -55,3 +55,4 @@
 # fix: resolve indexing error in main loop - 2025-04-30T20:02:12.825172
 # refactor: extract helper function - 2025-04-30T20:08:12.825172
 # docs: update installation instructions - 2025-05-03T20:04:12.825172
+# fix: update API response format - 2025-05-04T20:06:12.825172
