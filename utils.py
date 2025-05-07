@@ -71,3 +71,4 @@
 # docs: correct typo in API documentation - 2025-04-26T20:06:12.825172
 # feat: add export to CSV functionality - 2025-05-01T20:01:12.825172
 # chore: update dependencies - 2025-05-03T20:02:12.825172
+# feat: add export to CSV functionality - 2025-05-06T20:00:12.825172
