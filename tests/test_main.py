@@ -57,3 +57,4 @@
 # docs: update installation instructions - 2025-05-03T20:04:12.825172
 # fix: update API response format - 2025-05-04T20:06:12.825172
 # chore: update dependencies - 2025-05-10T20:01:12.825172
+# refactor: simplify error handling logic - 2025-05-10T20:02:12.825172
