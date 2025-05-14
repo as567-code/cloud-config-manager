@@ -41,3 +41,4 @@
 # docs: correct typo in API documentation - 2025-05-04T20:00:12.825172
 # style: fix indentation and formatting - 2025-05-06T20:07:12.825172
 # fix: update API response format - 2025-05-12T20:03:12.825172
+# docs: update installation instructions - 2025-05-13T20:02:12.825172
