@@ -51,3 +51,4 @@
 # refactor: optimize database query performance - 2025-05-06T20:04:12.825172
 # fix: prevent memory leak in worker process - 2025-05-06T20:09:12.825172
 # feat: add export to CSV functionality - 2025-05-12T20:08:12.825172
+# style: responsive design adjustments - 2025-05-13T20:00:12.825172
