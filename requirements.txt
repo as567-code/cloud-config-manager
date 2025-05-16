@@ -66,3 +66,4 @@
 # feat: implement dark mode support - 2025-05-03T20:03:12.825172
 # perf: improve image loading speed - 2025-05-06T20:03:12.825172
 # style: update button colors - 2025-05-15T20:03:12.825172
+# docs: update installation instructions - 2025-05-15T20:07:12.825172
