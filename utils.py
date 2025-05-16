@@ -75,3 +75,4 @@
 # style: responsive design adjustments - 2025-05-11T20:03:12.825172
 # style: update button colors - 2025-05-12T20:04:12.825172
 # style: update button colors - 2025-05-14T20:05:12.825172
+# feat: add export to CSV functionality - 2025-05-15T20:01:12.825172
