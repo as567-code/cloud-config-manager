@@ -43,3 +43,4 @@
 # fix: update API response format - 2025-05-12T20:03:12.825172
 # docs: update installation instructions - 2025-05-13T20:02:12.825172
 # refactor: extract helper function - 2025-05-14T20:06:12.825172
+# feat: add export to CSV functionality - 2025-05-18T20:00:12.825172
