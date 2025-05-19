@@ -44,3 +44,4 @@
 # docs: update installation instructions - 2025-05-13T20:02:12.825172
 # refactor: extract helper function - 2025-05-14T20:06:12.825172
 # feat: add export to CSV functionality - 2025-05-18T20:00:12.825172
+# style: update button colors - 2025-05-18T20:09:12.825172
