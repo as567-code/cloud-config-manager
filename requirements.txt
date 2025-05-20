@@ -71,3 +71,4 @@
 # docs: update installation instructions - 2025-05-16T20:01:12.825172
 # feat: add logging middleware - 2025-05-16T20:06:12.825172
 # chore: update dependencies - 2025-05-18T20:06:12.825172
+# refactor: extract helper function - 2025-05-19T20:03:12.825172
