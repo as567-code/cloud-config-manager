@@ -58,3 +58,4 @@
 # feat: add export to CSV functionality - 2025-05-10T20:04:12.825172
 # feat: add logging middleware - 2025-05-11T20:05:12.825172
 # feat: add user authentication module - 2025-05-15T20:09:12.825172
+# chore: clean up unused variables - 2025-05-19T20:04:12.825172
