@@ -50,3 +50,4 @@
 # fix: handle edge case in date parsing - 2025-05-14T20:01:12.825172
 # feat: implement dark mode support - 2025-05-18T20:04:12.825172
 # docs: update installation instructions - 2025-05-18T20:10:12.825172
+# refactor: simplify error handling logic - 2025-05-22T20:00:12.825172
