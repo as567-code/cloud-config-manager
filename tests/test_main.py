@@ -66,3 +66,4 @@
 # style: responsive design adjustments - 2025-05-18T20:01:12.825172
 # fix: prevent memory leak in worker process - 2025-05-20T20:01:12.825172
 # fix: update API response format - 2025-05-22T20:03:12.825172
+# feat: add export to CSV functionality - 2025-05-24T20:03:12.825172
