@@ -66,3 +66,4 @@
 # fix: update API response format - 2025-05-12T20:07:12.825172
 # style: update button colors - 2025-05-18T20:11:12.825172
 # refactor: optimize database query performance - 2025-05-20T20:02:12.825172
+# perf: improve image loading speed - 2025-05-26T20:01:12.825172
