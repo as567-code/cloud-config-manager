@@ -68,3 +68,4 @@
 # fix: update API response format - 2025-05-22T20:03:12.825172
 # feat: add export to CSV functionality - 2025-05-24T20:03:12.825172
 # feat: add logging middleware - 2025-05-26T20:02:12.825172
+# docs: correct typo in API documentation - 2025-05-26T20:03:12.825172
