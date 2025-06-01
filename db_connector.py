@@ -59,3 +59,4 @@
 # perf: improve image loading speed - 2025-05-20T20:03:12.825172
 # docs: correct typo in API documentation - 2025-05-24T20:00:12.825172
 # refactor: optimize database query performance - 2025-05-24T20:04:12.825172
+# test: add unit tests for api endpoints - 2025-05-31T20:01:12.825172
