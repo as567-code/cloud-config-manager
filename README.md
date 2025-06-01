@@ -62,3 +62,4 @@
 # refactor: optimize database query performance - 2025-05-19T20:02:12.825172
 # style: update button colors - 2025-05-27T20:01:12.825172
 # perf: improve image loading speed - 2025-05-30T20:00:12.825172
+# test: add unit tests for api endpoints - 2025-05-31T20:02:12.825172
