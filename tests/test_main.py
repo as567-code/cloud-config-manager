@@ -72,3 +72,4 @@
 # feat: add export to CSV functionality - 2025-05-31T20:03:12.825172
 # style: fix indentation and formatting - 2025-06-01T20:01:12.825172
 # feat: add logging middleware - 2025-06-02T20:06:12.825172
+# perf: improve image loading speed - 2025-06-03T20:09:12.825172
