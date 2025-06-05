@@ -77,3 +77,4 @@
 # test: add unit tests for api endpoints - 2025-05-28T20:01:12.825172
 # style: fix indentation and formatting - 2025-05-31T20:04:12.825172
 # fix: prevent memory leak in worker process - 2025-06-01T20:00:12.825172
+# docs: update installation instructions - 2025-06-04T20:00:12.825172
