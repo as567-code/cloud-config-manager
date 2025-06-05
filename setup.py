@@ -48,3 +48,4 @@
 # feat: add export to CSV functionality - 2025-06-01T20:02:12.825172
 # style: responsive design adjustments - 2025-06-02T20:07:12.825172
 # docs: update installation instructions - 2025-06-02T20:09:12.825172
+# docs: correct typo in API documentation - 2025-06-04T20:01:12.825172
