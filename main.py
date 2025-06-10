@@ -70,3 +70,4 @@
 # style: responsive design adjustments - 2025-06-05T20:11:12.825172
 # docs: correct typo in API documentation - 2025-06-06T20:04:12.825172
 # fix: update API response format - 2025-06-06T20:07:12.825172
+# feat: add export to CSV functionality - 2025-06-09T20:02:12.825172
