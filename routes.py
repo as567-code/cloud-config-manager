@@ -71,3 +71,4 @@
 # style: fix indentation and formatting - 2025-06-05T20:02:12.825172
 # feat: add logging middleware - 2025-06-06T20:02:12.825172
 # feat: add export to CSV functionality - 2025-06-07T20:00:12.825172
+# chore: clean up unused variables - 2025-06-10T20:01:12.825172
