@@ -87,3 +87,4 @@
 # style: update button colors - 2025-06-03T20:05:12.825172
 # fix: prevent memory leak in worker process - 2025-06-09T20:05:12.825172
 # feat: add user authentication module - 2025-06-10T20:06:12.825172
+# fix: update API response format - 2025-06-10T20:08:12.825172
