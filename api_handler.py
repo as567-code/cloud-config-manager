@@ -66,3 +66,4 @@
 # chore: update dependencies - 2025-06-03T20:03:12.825172
 # docs: correct typo in API documentation - 2025-06-05T20:05:12.825172
 # style: responsive design adjustments - 2025-06-10T20:07:12.825172
+# feat: add export to CSV functionality - 2025-06-15T20:04:12.825172
