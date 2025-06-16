@@ -65,3 +65,4 @@
 # style: fix indentation and formatting - 2025-06-06T20:11:12.825172
 # chore: clean up unused variables - 2025-06-07T20:02:12.825172
 # feat: implement dark mode support - 2025-06-10T20:04:12.825172
+# docs: update installation instructions - 2025-06-15T20:01:12.825172
