@@ -53,3 +53,4 @@
 # refactor: optimize database query performance - 2025-06-06T20:03:12.825172
 # style: update button colors - 2025-06-09T20:00:12.825172
 # feat: implement dark mode support - 2025-06-15T20:00:12.825172
+# docs: update installation instructions - 2025-06-26T20:01:12.825172
