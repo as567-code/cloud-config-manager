@@ -69,3 +69,4 @@
 # feat: add export to CSV functionality - 2025-06-15T20:04:12.825172
 # feat: add logging middleware - 2025-06-15T20:05:12.825172
 # fix: prevent memory leak in worker process - 2025-06-26T20:06:12.825172
+# docs: correct typo in API documentation - 2025-06-27T20:01:12.825172
