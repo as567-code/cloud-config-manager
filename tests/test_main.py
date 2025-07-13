@@ -79,3 +79,4 @@
 # docs: update installation instructions - 2025-06-28T20:01:12.825172
 # refactor: simplify error handling logic - 2025-06-29T20:02:12.825172
 # docs: update installation instructions - 2025-07-11T20:05:12.825172
+# docs: correct typo in API documentation - 2025-07-12T20:00:12.825172
