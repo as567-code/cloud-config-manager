@@ -84,3 +84,4 @@
 # chore: clean up unused variables - 2025-07-15T20:03:12.825172
 # feat: add export to CSV functionality - 2025-07-16T20:01:12.825172
 # fix: handle edge case in date parsing - 2025-07-22T20:02:12.825172
+# feat: add export to CSV functionality - 2025-07-24T20:01:12.825172
