@@ -85,3 +85,4 @@
 # feat: add export to CSV functionality - 2025-07-16T20:01:12.825172
 # fix: handle edge case in date parsing - 2025-07-22T20:02:12.825172
 # feat: add export to CSV functionality - 2025-07-24T20:01:12.825172
+# docs: correct typo in API documentation - 2025-08-01T20:05:12.825172
