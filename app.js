@@ -72,3 +72,4 @@
 # style: update button colors - 2025-07-19T20:06:12.825172
 # fix: handle edge case in date parsing - 2025-07-22T20:03:12.825172
 # chore: update dependencies - 2025-07-31T20:03:12.825172
+# docs: update installation instructions - 2025-08-05T20:03:12.825172
