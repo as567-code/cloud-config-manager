@@ -87,3 +87,4 @@
 # feat: add export to CSV functionality - 2025-07-24T20:01:12.825172
 # docs: correct typo in API documentation - 2025-08-01T20:05:12.825172
 # chore: update dependencies - 2025-08-02T20:04:12.825172
+# fix: handle edge case in date parsing - 2025-08-06T20:02:12.825172
