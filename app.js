@@ -74,3 +74,4 @@
 # chore: update dependencies - 2025-07-31T20:03:12.825172
 # docs: update installation instructions - 2025-08-05T20:03:12.825172
 # fix: handle edge case in date parsing - 2025-08-06T20:01:12.825172
+# style: responsive design adjustments - 2025-08-13T20:02:12.825172
