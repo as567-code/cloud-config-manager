@@ -65,3 +65,4 @@
 # fix: prevent memory leak in worker process - 2025-07-27T20:00:12.825172
 # fix: resolve indexing error in main loop - 2025-08-01T20:02:12.825172
 # docs: update installation instructions - 2025-08-09T20:05:12.825172
+# fix: update API response format - 2025-08-14T20:06:12.825172
