@@ -95,3 +95,4 @@
 # refactor: extract helper function - 2025-08-14T20:08:12.825172
 # feat: implement dark mode support - 2025-08-16T20:00:12.825172
 # chore: update dependencies - 2025-08-16T20:02:12.825172
+# docs: update installation instructions - 2025-08-16T20:03:12.825172
