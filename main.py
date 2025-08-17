@@ -93,3 +93,4 @@
 # perf: improve image loading speed - 2025-08-09T20:03:12.825172
 # feat: add export to CSV functionality - 2025-08-14T20:04:12.825172
 # refactor: extract helper function - 2025-08-14T20:08:12.825172
+# feat: implement dark mode support - 2025-08-16T20:00:12.825172
