@@ -77,3 +77,4 @@
 # style: responsive design adjustments - 2025-08-13T20:02:12.825172
 # docs: update installation instructions - 2025-08-15T20:01:12.825172
 # feat: add export to CSV functionality - 2025-08-15T20:06:12.825172
+# refactor: simplify error handling logic - 2025-08-16T20:08:12.825172
