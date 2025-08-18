@@ -80,3 +80,4 @@
 # style: fix indentation and formatting - 2025-08-02T20:03:12.825172
 # chore: update dependencies - 2025-08-09T20:06:12.825172
 # chore: clean up unused variables - 2025-08-17T20:04:12.825172
+# refactor: extract helper function - 2025-08-17T20:07:12.825172
