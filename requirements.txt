@@ -100,3 +100,4 @@
 # feat: add export to CSV functionality - 2025-08-14T20:05:12.825172
 # docs: update installation instructions - 2025-08-14T20:07:12.825172
 # feat: add logging middleware - 2025-08-16T20:09:12.825172
+# refactor: simplify error handling logic - 2025-08-17T20:05:12.825172
