@@ -98,3 +98,4 @@
 # docs: update installation instructions - 2025-08-16T20:03:12.825172
 # chore: clean up unused variables - 2025-08-16T20:06:12.825172
 # style: update button colors - 2025-08-16T20:07:12.825172
+# docs: correct typo in API documentation - 2025-08-17T20:01:12.825172
