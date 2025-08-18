@@ -82,3 +82,4 @@
 # perf: improve image loading speed - 2025-08-09T20:00:12.825172
 # fix: prevent memory leak in worker process - 2025-08-13T20:00:12.825172
 # chore: update dependencies - 2025-08-15T20:00:12.825172
+# feat: add export to CSV functionality - 2025-08-17T20:02:12.825172
