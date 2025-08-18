@@ -78,3 +78,4 @@
 # docs: update installation instructions - 2025-08-15T20:01:12.825172
 # feat: add export to CSV functionality - 2025-08-15T20:06:12.825172
 # refactor: simplify error handling logic - 2025-08-16T20:08:12.825172
+# fix: handle edge case in date parsing - 2025-08-17T20:00:12.825172
