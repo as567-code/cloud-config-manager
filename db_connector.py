@@ -84,3 +84,4 @@
 # chore: update dependencies - 2025-08-15T20:00:12.825172
 # feat: add export to CSV functionality - 2025-08-17T20:02:12.825172
 # feat: add user authentication module - 2025-08-17T20:03:12.825172
+# perf: improve image loading speed - 2025-08-21T20:06:12.825172
