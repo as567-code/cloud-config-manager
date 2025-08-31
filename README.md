@@ -84,3 +84,4 @@
 # docs: correct typo in API documentation - 2025-08-27T20:06:12.825172
 # refactor: optimize database query performance - 2025-08-30T20:01:12.825172
 # perf: improve image loading speed - 2025-08-30T20:02:12.825172
+# fix: update API response format - 2025-08-30T20:03:12.825172
