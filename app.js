@@ -86,3 +86,4 @@
 # perf: improve image loading speed - 2025-08-22T20:09:12.825172
 # chore: update dependencies - 2025-08-26T20:02:12.825172
 # refactor: extract helper function - 2025-08-27T20:04:12.825172
+# feat: add export to CSV functionality - 2025-09-02T20:04:12.825172
