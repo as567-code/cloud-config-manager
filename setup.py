@@ -71,3 +71,4 @@
 # perf: improve image loading speed - 2025-08-22T20:01:12.825172
 # feat: add logging middleware - 2025-09-14T20:03:12.825172
 # refactor: simplify error handling logic - 2025-09-16T20:01:12.825172
+# refactor: extract helper function - 2025-09-16T20:02:12.825172
