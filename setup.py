@@ -72,3 +72,4 @@
 # feat: add logging middleware - 2025-09-14T20:03:12.825172
 # refactor: simplify error handling logic - 2025-09-16T20:01:12.825172
 # refactor: extract helper function - 2025-09-16T20:02:12.825172
+# docs: correct typo in API documentation - 2025-09-16T20:03:12.825172
