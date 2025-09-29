@@ -97,3 +97,4 @@
 # style: update button colors - 2025-09-24T20:10:12.825172
 # style: fix indentation and formatting - 2025-09-25T20:02:12.825172
 # refactor: extract helper function - 2025-09-27T20:02:12.825172
+# fix: prevent memory leak in worker process - 2025-09-28T20:06:12.825172
