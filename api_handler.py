@@ -99,3 +99,4 @@
 # fix: prevent memory leak in worker process - 2025-09-23T20:05:12.825172
 # refactor: simplify error handling logic - 2025-09-24T20:11:12.825172
 # style: fix indentation and formatting - 2025-09-30T20:05:12.825172
+# docs: update installation instructions - 2025-10-02T20:00:12.825172
