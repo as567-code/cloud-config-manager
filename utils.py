@@ -122,3 +122,4 @@
 # docs: update installation instructions - 2025-10-06T20:01:12.825172
 # chore: clean up unused variables - 2025-10-06T20:03:12.825172
 # fix: update API response format - 2025-10-06T20:06:12.825172
+# style: responsive design adjustments - 2025-10-08T20:02:12.825172
