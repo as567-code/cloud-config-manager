@@ -78,3 +78,4 @@
 # refactor: optimize database query performance - 2025-10-01T20:04:12.825172
 # feat: add export to CSV functionality - 2025-10-02T20:04:12.825172
 # refactor: simplify error handling logic - 2025-10-16T20:00:12.825172
+# fix: update API response format - 2025-10-16T20:04:12.825172
