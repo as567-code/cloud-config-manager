@@ -103,3 +103,4 @@
 # style: fix indentation and formatting - 2025-10-08T20:00:12.825172
 # docs: correct typo in API documentation - 2025-10-08T20:05:12.825172
 # feat: add export to CSV functionality - 2025-10-17T20:05:12.825172
+# fix: update API response format - 2025-10-17T20:06:12.825172
