@@ -106,3 +106,4 @@
 # docs: correct typo in API documentation - 2025-10-17T20:04:12.825172
 # docs: update installation instructions - 2025-10-25T20:00:12.825172
 # refactor: simplify error handling logic - 2025-10-26T20:03:12.825172
+# fix: prevent memory leak in worker process - 2025-10-26T20:05:12.825172
