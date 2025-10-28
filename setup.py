@@ -83,3 +83,4 @@
 # refactor: simplify error handling logic - 2025-10-18T20:01:12.825172
 # docs: update installation instructions - 2025-10-18T20:09:12.825172
 # test: add unit tests for api endpoints - 2025-10-21T20:04:12.825172
+# fix: update API response format - 2025-10-27T20:04:12.825172
