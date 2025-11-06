@@ -108,3 +108,4 @@
 # fix: handle edge case in date parsing - 2025-10-12T20:00:12.825172
 # fix: handle edge case in date parsing - 2025-10-17T20:00:12.825172
 # refactor: extract helper function - 2025-10-18T20:10:12.825172
+# docs: update installation instructions - 2025-11-05T20:01:12.825172
