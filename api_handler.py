@@ -116,3 +116,4 @@
 # feat: add logging middleware - 2025-11-09T20:00:12.825172
 # perf: improve image loading speed - 2025-11-09T20:04:12.825172
 # feat: add user authentication module - 2025-11-14T20:06:12.825172
+# feat: add export to CSV functionality - 2025-11-15T20:00:12.825172
