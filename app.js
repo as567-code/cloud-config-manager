@@ -107,3 +107,4 @@
 # refactor: simplify error handling logic - 2025-11-06T20:04:12.825172
 # refactor: extract helper function - 2025-11-11T20:02:12.825172
 # refactor: extract helper function - 2025-11-14T20:01:12.825172
+# docs: update installation instructions - 2025-11-17T20:00:12.825172
