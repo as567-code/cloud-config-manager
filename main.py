@@ -135,3 +135,4 @@
 # feat: add logging middleware - 2025-11-14T20:10:12.825172
 # fix: resolve indexing error in main loop - 2025-11-15T20:01:12.825172
 # style: update button colors - 2025-11-17T20:01:12.825172
+# fix: update API response format - 2025-11-20T20:00:12.825172
